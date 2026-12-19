@@ -1,7 +1,7 @@
 # Agalica Xray: help and support
 
-Agalica Xray is a VPN client for iPhone. It sends each app, domain or IP address either directly or
-through a server you choose, switches profiles by itself when you change country, and can reach your
+Agalica Xray is a VPN client for iPhone. It sends each website, domain or IP address either directly
+or through a server you choose, switches profiles by itself when you change country, and can reach your
 own machines with Tailscale built in.
 
 - **Ask a question or report a problem:** [open an issue](https://github.com/nesteagirl/xray-support/issues/new). Issues are public, so please leave out passwords, server links, keys and personal details.
